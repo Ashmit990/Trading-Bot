@@ -1,0 +1,296 @@
+2026-07-07 16:15:17,179 | INFO     | trading_bot | Initialized Binance Futures client (environment: Demo Trading)
+2026-07-07 16:15:17,180 | INFO     | trading_bot | Placing STOP_LIMIT SELL order for 0.01 BTCUSDT @ 59000.0 (stop @ 59500.0)
+2026-07-07 16:15:17,181 | INFO     | trading_bot | Request -> futures_create_order | params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'STOP', 'quantity': 0.01, 'price': 59000.0, 'stopPrice': 59500.0, 'timeInForce': 'GTC'}
+2026-07-07 16:15:18,424 | INFO     | trading_bot | Response <- futures_create_order | response={'algoId': 1000000128484996, 'clientAlgoId': 'x-Cb7ytekJcce30becdd2b7ba12cd735', 'algoType': 'CONDITIONAL', 'orderType': 'STOP', 'symbol': 'BTCUSDT', 'side': 'SELL', 'positionSide': 'BOTH', 'timeInForce': 'GTC', 'quantity': '0.0100', 'algoStatus': 'NEW', 'triggerPrice': '59500.00', 'price': '59000.00', 'icebergQuantity': None, 'selfTradePreventionMode': 'EXPIRE_MAKER', 'workingType': 'CONTRACT_PRICE', 'priceMatch': 'NONE', 'closePosition': False, 'priceProtect': False, 'reduceOnly': False, 'createTime': 1783420218567, 'updateTime': 1783420218567, 'triggerTime': 0, 'goodTillDate': 0}
+2026-07-07 16:15:18,428 | ERROR    | trading_bot | Unexpected error: 3 validation errors for OrderResult
+order_id
+  Input should be a valid integer [type=int_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/int_type
+status
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+order_type
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+Traceback (most recent call last):
+  File "C:\Users\Acer\Downloads\trading_bot_pro\trading_bot_pro\src\trading_bot\cli.py", line 125, in main
+    result = service.place_order(order_request)
+  File "C:\Users\Acer\Downloads\trading_bot_pro\trading_bot_pro\src\trading_bot\orders.py", line 38, in place_order
+    return OrderResult.from_binance_response(raw_response)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\Acer\Downloads\trading_bot_pro\trading_bot_pro\src\trading_bot\models.py", line 107, in from_binance_response
+    return cls(
+        order_id=response.get("orderId"),
+    ...<10 lines>...
+        raw_response=response,
+    )
+  File "C:\Users\Acer\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\pydantic\main.py", line 263, in __init__
+    validated_self = self.__pydantic_validator__.validate_python(data, self_instance=self)
+pydantic_core._pydantic_core.ValidationError: 3 validation errors for OrderResult
+order_id
+  Input should be a valid integer [type=int_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/int_type
+status
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+order_type
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-07-07 16:17:42,024 | INFO     | trading_bot | Initialized Binance Futures client (environment: Demo Trading)
+2026-07-07 16:17:42,025 | INFO     | trading_bot | Placing STOP_LIMIT SELL order for 0.01 BTCUSDT @ 59000.0 (stop @ 59500.0)
+2026-07-07 16:17:42,026 | INFO     | trading_bot | Request -> futures_create_order | params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'STOP', 'quantity': 0.01, 'price': 59000.0, 'stopPrice': 59500.0, 'timeInForce': 'GTC'}
+2026-07-07 16:17:43,023 | INFO     | trading_bot | Response <- futures_create_order | response={'algoId': 1000000128486993, 'clientAlgoId': 'x-Cb7ytekJ8f9b225ad07608e00fb005', 'algoType': 'CONDITIONAL', 'orderType': 'STOP', 'symbol': 'BTCUSDT', 'side': 'SELL', 'positionSide': 'BOTH', 'timeInForce': 'GTC', 'quantity': '0.0100', 'algoStatus': 'NEW', 'triggerPrice': '59500.00', 'price': '59000.00', 'icebergQuantity': None, 'selfTradePreventionMode': 'EXPIRE_MAKER', 'workingType': 'CONTRACT_PRICE', 'priceMatch': 'NONE', 'closePosition': False, 'priceProtect': False, 'reduceOnly': False, 'createTime': 1783420363162, 'updateTime': 1783420363167, 'triggerTime': 0, 'goodTillDate': 0}
+2026-07-07 16:17:43,025 | ERROR    | trading_bot | Unexpected error: 3 validation errors for OrderResult
+order_id
+  Input should be a valid integer [type=int_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/int_type
+status
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+order_type
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+Traceback (most recent call last):
+  File "C:\Users\Acer\Downloads\trading_bot_pro\trading_bot_pro\src\trading_bot\cli.py", line 125, in main
+    result = service.place_order(order_request)
+  File "C:\Users\Acer\Downloads\trading_bot_pro\trading_bot_pro\src\trading_bot\orders.py", line 38, in place_order
+    return OrderResult.from_binance_response(raw_response)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\Acer\Downloads\trading_bot_pro\trading_bot_pro\src\trading_bot\models.py", line 107, in from_binance_response
+    return cls(
+        order_id=response.get("orderId"),
+    ...<10 lines>...
+        raw_response=response,
+    )
+  File "C:\Users\Acer\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\pydantic\main.py", line 263, in __init__
+    validated_self = self.__pydantic_validator__.validate_python(data, self_instance=self)
+pydantic_core._pydantic_core.ValidationError: 3 validation errors for OrderResult
+order_id
+  Input should be a valid integer [type=int_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/int_type
+status
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+order_type
+  Input should be a valid string [type=string_type, input_value=None, input_type=NoneType]
+    For further information visit https://errors.pydantic.dev/2.13/v/string_type
+2026-07-07 16:19:28,388 | ERROR    | trading_bot | Unexpected error: HTTPSConnectionPool(host='demo-api.binance.com', port=443): Max retries exceeded with url: /api/v3/ping (Caused by NameResolutionError("HTTPSConnection(host='demo-api.binance.com', port=443): Failed to resolve 'demo-api.binance.com' ([Errno 11001] getaddrinfo failed)"))
+Traceback (most recent call last):
+  File "C:\Users\Acer\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\connection.py", line 204, in _new_conn
+    sock = connection.create_connection(
+        (self._dns_host, self.port),
+    ...<2 lines>...
+        socket_options=self.socket_options,
+    )
+  File "C:\Users\Acer\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\util\connection.py", line 60, in create_connection
+    for res in socket.getaddrinfo(host, port, family, socket.SOCK_STREAM):
+               ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Acer\AppData\Local\Python\pythoncore-3.14-64\Lib\socket.py", line 987, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Acer\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\connectionpool.py", line 788, in urlopen
+    response = self._make_request(
+        conn,
+    ...<10 lines>...
+        **response_kw,
+    )
+  File "C:\Users\Acer\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\connectionpool.py", line 488, in _make_request
+    raise new_e
+  File "C:\Users\Acer\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Acer\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\connectionpool.py", line 1106, in _validate_conn
+    conn.connect()
+    ~~~~~~~~~~~~^^
+  File "C:\Users\Acer\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\connection.py", line 759, in connect
+    self.sock = sock = self._new_conn()
+                       ~~~~~~~~~~~~~~^^
+  File "C:\Users\Acer\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\connection.py", line 211, in _new_conn
+    raise NameResolutionError(self.host, self, e) from e
+urllib3.exceptions.NameResolutionError: HTTPSConnection(host='demo-api.binance.com', port=443): Failed to resolve 'demo-api.binance.com' ([Errno 11001] getaddrinfo failed)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Acer\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\requests\adapters.py", line 696, in send
+    resp = conn.urlopen(
+        method=request.method,
+    ...<9 lines>...
+        chunked=chunked,
+    )
+  File "C:\Users\Acer\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\connectionpool.py", line 842, in urlopen
+    retries = retries.increment(
+        method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]
+    )
+  File "C:\Users\Acer\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\util\retry.py", line 543, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='demo-api.binance.com', port=443): Max retries exceeded with url: /api/v3/ping (Caused by NameResolutionError("HTTPSConnection(host='demo-api.binance.com', port=443): Failed to resolve 'demo-api.binance.com' ([Errno 11001] getaddrinfo failed)"))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Acer\Downloads\trading_bot_pro\trading_bot_pro\src\trading_bot\cli.py", line 123, in main
+    client = BinanceFuturesTestnetClient(settings)
+  File "C:\Users\Acer\Downloads\trading_bot_pro\trading_bot_pro\src\trading_bot\client.py", line 49, in __init__
+    self._client = Client(
+                   ~~~~~~^
+        settings.binance_api_key,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+        requests_params={"timeout": settings.request_timeout_seconds},
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Acer\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\binance\client.py", line 56, in __init__
+    self.ping()
+    ~~~~~~~~~^^
+  File "C:\Users\Acer\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\binance\client.py", line 373, in ping
+    return self._get("ping")
+           ~~~~~~~~~^^^^^^^^
+  File "C:\Users\Acer\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\binance\client.py", line 205, in _get
+    return self._request_api("get", path, signed, version, **kwargs)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Acer\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\binance\client.py", line 139, in _request_api
+    return self._request(method, uri, signed, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Acer\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\binance\client.py", line 95, in _request
+    self.response = getattr(self.session, method)(
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        uri, headers=headers, data=data, **kwargs
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Acer\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\requests\sessions.py", line 671, in get
+    return self.request("GET", url, params=params, **kwargs)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Acer\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\requests\sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+  File "C:\Users\Acer\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\requests\sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+  File "C:\Users\Acer\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\requests\adapters.py", line 729, in send
+    raise ConnectionError(e, request=request)
+requests.exceptions.ConnectionError: HTTPSConnectionPool(host='demo-api.binance.com', port=443): Max retries exceeded with url: /api/v3/ping (Caused by NameResolutionError("HTTPSConnection(host='demo-api.binance.com', port=443): Failed to resolve 'demo-api.binance.com' ([Errno 11001] getaddrinfo failed)"))
+2026-07-07 16:19:40,678 | INFO     | trading_bot | Initialized Binance Futures client (environment: Demo Trading)
+2026-07-07 16:19:40,679 | INFO     | trading_bot | Placing STOP_LIMIT SELL order for 0.01 BTCUSDT @ 59000.0 (stop @ 59500.0)
+2026-07-07 16:19:40,679 | INFO     | trading_bot | Request -> futures_create_order | params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'STOP', 'quantity': 0.01, 'price': 59000.0, 'stopPrice': 59500.0, 'timeInForce': 'GTC'}
+2026-07-07 16:19:41,635 | INFO     | trading_bot | Response <- futures_create_order | response={'algoId': 1000000128488432, 'clientAlgoId': 'x-Cb7ytekJba9afe154db058dfef740f', 'algoType': 'CONDITIONAL', 'orderType': 'STOP', 'symbol': 'BTCUSDT', 'side': 'SELL', 'positionSide': 'BOTH', 'timeInForce': 'GTC', 'quantity': '0.0100', 'algoStatus': 'NEW', 'triggerPrice': '59500.00', 'price': '59000.00', 'icebergQuantity': None, 'selfTradePreventionMode': 'EXPIRE_MAKER', 'workingType': 'CONTRACT_PRICE', 'priceMatch': 'NONE', 'closePosition': False, 'priceProtect': False, 'reduceOnly': False, 'createTime': 1783420481792, 'updateTime': 1783420481793, 'triggerTime': 0, 'goodTillDate': 0}
+2026-07-07 16:22:08,132 | INFO     | trading_bot | Initialized Binance Futures client (environment: Demo Trading)
+2026-07-07 16:22:08,135 | INFO     | trading_bot | Placing MARKET BUY order for 20.0 BTCUSDT
+2026-07-07 16:22:08,136 | INFO     | trading_bot | Request -> futures_create_order | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 20.0}
+2026-07-07 16:22:09,569 | ERROR    | trading_bot | Binance API error: code=-2019 message=Margin is insufficient.
+2026-07-07 16:31:56,059 | INFO     | trading_bot | Initialized Binance Futures client (environment: Demo Trading)
+2026-07-07 16:31:56,062 | INFO     | trading_bot | Placing STOP_LIMIT SELL order for 0.01 BTCUSDT @ 59000.0 (stop @ 59500.0)
+2026-07-07 16:31:56,063 | INFO     | trading_bot | Request -> futures_create_order | params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'STOP', 'quantity': 0.01, 'price': 59000.0, 'stopPrice': 59500.0, 'timeInForce': 'GTC'}
+2026-07-07 16:31:57,677 | INFO     | trading_bot | Response <- futures_create_order | response={'algoId': 1000000128497674, 'clientAlgoId': 'x-Cb7ytekJ983b76b36d200afdf91222', 'algoType': 'CONDITIONAL', 'orderType': 'STOP', 'symbol': 'BTCUSDT', 'side': 'SELL', 'positionSide': 'BOTH', 'timeInForce': 'GTC', 'quantity': '0.0100', 'algoStatus': 'NEW', 'triggerPrice': '59500.00', 'price': '59000.00', 'icebergQuantity': None, 'selfTradePreventionMode': 'EXPIRE_MAKER', 'workingType': 'CONTRACT_PRICE', 'priceMatch': 'NONE', 'closePosition': False, 'priceProtect': False, 'reduceOnly': False, 'createTime': 1783421217812, 'updateTime': 1783421217812, 'triggerTime': 0, 'goodTillDate': 0}
+2026-07-07 16:35:41,178 | ERROR    | trading_bot | Unexpected error: HTTPSConnectionPool(host='demo-api.binance.com', port=443): Max retries exceeded with url: /api/v3/ping (Caused by NameResolutionError("HTTPSConnection(host='demo-api.binance.com', port=443): Failed to resolve 'demo-api.binance.com' ([Errno 11001] getaddrinfo failed)"))
+Traceback (most recent call last):
+  File "C:\Users\Acer\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\connection.py", line 204, in _new_conn
+    sock = connection.create_connection(
+        (self._dns_host, self.port),
+    ...<2 lines>...
+        socket_options=self.socket_options,
+    )
+  File "C:\Users\Acer\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\util\connection.py", line 60, in create_connection
+    for res in socket.getaddrinfo(host, port, family, socket.SOCK_STREAM):
+               ~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Acer\AppData\Local\Python\pythoncore-3.14-64\Lib\socket.py", line 987, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Acer\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\connectionpool.py", line 788, in urlopen
+    response = self._make_request(
+        conn,
+    ...<10 lines>...
+        **response_kw,
+    )
+  File "C:\Users\Acer\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\connectionpool.py", line 488, in _make_request
+    raise new_e
+  File "C:\Users\Acer\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\connectionpool.py", line 464, in _make_request
+    self._validate_conn(conn)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\Acer\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\connectionpool.py", line 1106, in _validate_conn
+    conn.connect()
+    ~~~~~~~~~~~~^^
+  File "C:\Users\Acer\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\connection.py", line 759, in connect
+    self.sock = sock = self._new_conn()
+                       ~~~~~~~~~~~~~~^^
+  File "C:\Users\Acer\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\connection.py", line 211, in _new_conn
+    raise NameResolutionError(self.host, self, e) from e
+urllib3.exceptions.NameResolutionError: HTTPSConnection(host='demo-api.binance.com', port=443): Failed to resolve 'demo-api.binance.com' ([Errno 11001] getaddrinfo failed)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\Acer\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\requests\adapters.py", line 696, in send
+    resp = conn.urlopen(
+        method=request.method,
+    ...<9 lines>...
+        chunked=chunked,
+    )
+  File "C:\Users\Acer\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\connectionpool.py", line 842, in urlopen
+    retries = retries.increment(
+        method, url, error=new_e, _pool=self, _stacktrace=sys.exc_info()[2]
+    )
+  File "C:\Users\Acer\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\urllib3\util\retry.py", line 543, in increment
+    raise MaxRetryError(_pool, url, reason) from reason  # type: ignore[arg-type]
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='demo-api.binance.com', port=443): Max retries exceeded with url: /api/v3/ping (Caused by NameResolutionError("HTTPSConnection(host='demo-api.binance.com', port=443): Failed to resolve 'demo-api.binance.com' ([Errno 11001] getaddrinfo failed)"))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Acer\Downloads\trading_bot_pro\trading_bot_pro\src\trading_bot\cli.py", line 123, in main
+    client = BinanceFuturesTestnetClient(settings)
+  File "C:\Users\Acer\Downloads\trading_bot_pro\trading_bot_pro\src\trading_bot\client.py", line 49, in __init__
+    self._client = Client(
+                   ~~~~~~^
+        settings.binance_api_key,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<3 lines>...
+        requests_params={"timeout": settings.request_timeout_seconds},
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Acer\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\binance\client.py", line 56, in __init__
+    self.ping()
+    ~~~~~~~~~^^
+  File "C:\Users\Acer\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\binance\client.py", line 373, in ping
+    return self._get("ping")
+           ~~~~~~~~~^^^^^^^^
+  File "C:\Users\Acer\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\binance\client.py", line 205, in _get
+    return self._request_api("get", path, signed, version, **kwargs)
+           ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Acer\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\binance\client.py", line 139, in _request_api
+    return self._request(method, uri, signed, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Acer\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\binance\client.py", line 95, in _request
+    self.response = getattr(self.session, method)(
+                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        uri, headers=headers, data=data, **kwargs
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\Acer\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\requests\sessions.py", line 671, in get
+    return self.request("GET", url, params=params, **kwargs)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Acer\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\requests\sessions.py", line 651, in request
+    resp = self.send(prep, **send_kwargs)
+  File "C:\Users\Acer\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\requests\sessions.py", line 784, in send
+    r = adapter.send(request, **kwargs)
+  File "C:\Users\Acer\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\requests\adapters.py", line 729, in send
+    raise ConnectionError(e, request=request)
+requests.exceptions.ConnectionError: HTTPSConnectionPool(host='demo-api.binance.com', port=443): Max retries exceeded with url: /api/v3/ping (Caused by NameResolutionError("HTTPSConnection(host='demo-api.binance.com', port=443): Failed to resolve 'demo-api.binance.com' ([Errno 11001] getaddrinfo failed)"))
+2026-07-07 16:36:15,226 | INFO     | trading_bot | Initialized Binance Futures client (environment: Demo Trading)
+2026-07-07 16:36:15,226 | INFO     | trading_bot | Placing STOP_LIMIT SELL order for 0.01 BTCUSDT @ 59000.0 (stop @ 59500.0)
+2026-07-07 16:36:15,227 | INFO     | trading_bot | Request -> futures_create_order | params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'STOP', 'quantity': 0.01, 'price': 59000.0, 'stopPrice': 59500.0, 'timeInForce': 'GTC'}
+2026-07-07 16:36:16,423 | INFO     | trading_bot | Response <- futures_create_order | response={'algoId': 1000000128501198, 'clientAlgoId': 'x-Cb7ytekJ9094f2e99c1ef78e8315f8', 'algoType': 'CONDITIONAL', 'orderType': 'STOP', 'symbol': 'BTCUSDT', 'side': 'SELL', 'positionSide': 'BOTH', 'timeInForce': 'GTC', 'quantity': '0.0100', 'algoStatus': 'NEW', 'triggerPrice': '59500.00', 'price': '59000.00', 'icebergQuantity': None, 'selfTradePreventionMode': 'EXPIRE_MAKER', 'workingType': 'CONTRACT_PRICE', 'priceMatch': 'NONE', 'closePosition': False, 'priceProtect': False, 'reduceOnly': False, 'createTime': 1783421476569, 'updateTime': 1783421476575, 'triggerTime': 0, 'goodTillDate': 0}
